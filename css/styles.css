@@ -1,0 +1,614 @@
+/* __________________________________________________ GENERAL __________________________________________________ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #404040;
+  background-color: white;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* __________________________________________________ HEADER + BAR NAV __________________________________________________ */
+
+.bg-verde {
+  background-color: #0D3026;
+}
+
+.texto-verde {
+  color: #0D3026;
+}
+
+.logo {
+  background-image: url('../Multimedia/logo_desktop.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left center;
+  display: block;
+  text-indent: -9999px;
+  overflow: hidden;
+  white-space: nowrap;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 260px;
+  height: 70px;
+  z-index: 1;
+}
+
+.banner {
+  max-width: 100%;
+  height: 300px;
+  background-image: url('../Multimedia/banner_mobile.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.navbar {
+  background-color: #0D3026 !important;
+  height: 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1050;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 1rem;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.navbar-brand {
+  font-size: 1.1rem;
+}
+
+.navbar-brand img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-collapse {
+    background-color: #0D3026;
+    padding: 1rem;
+    border-radius: 0 0 10px 10px;
+  }
+
+.nav-link:hover,
+.nav-link.active {
+  color: #F5F1E8 !important;
+}
+
+.navbar-nav {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: #F5F1E8;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #F5F1E8;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: #F5F1E8;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link:focus::after {
+  width: 100%;
+}
+
+/* __________________________________________________ SECCION SOBRE __________________________________________________ */
+
+.sobre {
+  background-color: white;
+  padding: 2rem 1rem;
+}
+
+.titulo-seccion {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0D3026;
+  margin-bottom: 1.5rem;
+}
+
+.sobre p {
+  margin-bottom: 1rem;
+  color: #404040;
+  text-align: justify;
+}
+
+.sobre-grid {
+  display: block;
+  padding-left: 2.4rem;
+  padding-right: 2.4rem;
+}
+
+.sobre-grid p {
+  margin-bottom: 1rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+
+/* __________________________________________________ INFO GENERAL __________________________________________________ */
+
+.info-practica .bg-verde {
+  background-color: #0D3026;
+}
+
+.btn-entradas {
+  display: block;
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background-color: #F5F1E8;
+  border: 2px solid #0D3026;
+  color: #0D3026;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-entradas:hover {
+  background-color: #0D3026;
+  color: #F5F1E8;
+  font-weight: 700;
+}
+
+/* __________________________________________________ CURIOSIDADES __________________________________________________ */
+
+.curiosidades, .mapa {
+  background-color: white;
+}
+
+.curiosidades p,
+.mapa p {
+  color: #404040;
+  text-align: justify;
+}
+
+/* __________________________________________________ MAPA __________________________________________________ */
+
+.mapa img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 1rem;
+}
+
+/* __________________________________________________ RECORRIDOS __________________________________________________ */
+
+.recorridos {
+  background-color: #F5F1E8;
+}
+
+.recorridos p {
+  text-align: justify;
+}
+
+.recorrido-item {
+  gap: 1rem;
+}
+
+.icono-recorrido {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+.titulo-recorrido {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.text-azul {
+  color: #0F2E47;
+}
+
+.text-marron {
+  color: #9E5A2C;
+}
+
+.text-bordo {
+  color: #5C1B40;
+}
+
+.recorridos-grid {
+  margin-top: 20px;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.recorridos-grid .titulo-recorrido {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.recorridos-grid p {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #404040;
+}
+
+.recorridos-grid .icono-recorrido {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* __________________________________________________ VIDEO __________________________________________________ */
+
+.video {
+  background-color: white;
+}
+
+.video p {
+  text-align: justify;
+  color: #404040;
+}
+
+.ratio iframe {
+  border-radius: 8px;
+}
+
+/* __________________________________________________ FORMULARIO __________________________________________________ */
+
+.contacto {
+  background-color: #0D3026;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.input-crema {
+  background-color: #F5F1E8;
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem;
+  color: #0D3026;
+}
+
+.input-crema::placeholder {
+  color: #0D3026;
+  opacity: 0.7;
+}
+
+.contacto .form-label {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.contacto .btn {
+  margin-top: 1rem;
+  background-color: #F5F1E8;
+}
+
+.contacto-wrapper {
+  background-color: #0D3026;
+  width: 100%;
+}
+
+.formulario-full {
+  background-color: #0D3026;
+  width: 100%;
+}
+
+.formulario-full .container {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.formulario-full form button {
+  width: 100%;
+  background-color: #F5F1E8;
+  color: #0D3026;
+  font-weight: 700;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+.formulario-full form button:hover {
+  background-color: #0D3026;
+  color: #F5F1E8;
+  border: 2px solid #F5F1E8;
+}
+
+/* __________________________________________________ CARRUSEL __________________________________________________ */
+
+.galeria {
+  background-color: white;
+}
+
+.galeria img {
+  border-radius: 10px;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+/* __________________________________________________ FOOTER __________________________________________________ */
+
+
+.footer {
+  background-color: #0D3026;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.footer h4,
+.footer h5 {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #F5F1E8;
+}
+
+.footer p {
+  margin-bottom: 2rem;
+  font-weight: 50;
+  font-size: 0.7rem;
+  color: #F5F1E8;
+}
+
+.enlace-red {
+  text-decoration: none;
+  color: #F5F1E8;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: color 0.3s ease;
+}
+
+.enlace-red:hover {
+  color: #F5F1E8;
+}
+
+.redes {
+  flex-wrap: wrap;
+  text-align: center;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding: 0 1rem;
+}
+
+/* __________________________________________________ MEDIA QUERIES __________________________________________________ */
+
+/* _____________________________________________________ Desktop _____________________________________________________ */
+
+@media screen and (min-width: 992px) {
+
+  /* _______ HEADER + BAR NAV _______ */
+
+  .banner {
+    height: 500px;
+    background-image: url('../Multimedia/banner_desktop.png');
+  }
+
+  .logo {
+    width: 320px;
+    height: 85px;
+  }
+
+  .titulo-seccion {
+    font-size: 2.4rem;
+  }
+
+  .navbar-nav {
+    gap: 2rem;
+  }
+
+  .navbar-brand img {
+    height: 50px;
+  }
+
+  /* _______ SOBRE _______ */
+
+  .sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    max-width: 1140px;      /* como un container típico de Bootstrap */
+    margin: 0 auto;          /* centra la grilla */
+    padding: 0 1rem;         /* opcional, para más aire */
+  }
+
+  .columna-izquierda,
+  .columna-derecha {
+    padding: 0 1rem;
+  }
+
+  .sobre-grid p {
+    text-align: justify;
+    margin: 0;
+  }
+
+  /* _______ CURIOSIDADES _______ */
+
+  .curiosidades-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+
+  .curiosidad p {
+    text-align: justify;
+    margin: 0;
+  }
+
+/* _______ MAPA _______ */
+
+  .contenido-mapa {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .texto-mapa {
+    flex: 1;
+    padding-right: 2rem;
+  }
+
+  .imagen-mapa {
+    flex: 1;
+    max-width: 50%;
+  }
+
+  .imagen-mapa img {
+    width: 100%;
+    height: auto;
+  }
+
+/* _______ RECORRIDOS _______ */
+
+  .recorridos-grid .col-lg-4 {
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+/* _______ VIDEO _______ */
+
+  .video-texto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.video-texto p {
+  text-align: justify;
+  margin: 0;
+}
+
+/* _______ FORMULARIO _______ */
+
+.formulario-full form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2rem;
+  row-gap: 1.5rem;
+}
+
+.formulario-full form .mb-3:nth-child(4) {
+  grid-column: 2 / 3;
+  grid-row: 1 / span 3;
+  height: 100%;
+}
+
+.formulario-full form button {
+  grid-column: 1 / 3;
+  align-self: start;
+}
+
+/* _______ CARRUSEL _______ */
+
+  .galeria img {
+    max-height: 600px;
+  }
+
+/* _______ FOOTER _______ */
+
+.footer h4,
+.footer h5 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #F5F1E8;
+}
+
+.footer p {
+  margin-bottom: 2rem;
+  font-weight: 50;
+  font-size: 1rem;
+  color: #F5F1E8;
+}
+}
+
+/* _____________________________________________________ Tablet _____________________________________________________ */
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .navbar-brand img {
+    height: 35px; /* Tamaño intermedio entre mobile (20px) y desktop (50px) */
+  }
+
+  .formulario-full .container {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* _____________________________________________________ Animaciones _____________________________________________________ */
+
+.titulo-seccion {
+  animation: fadeInUp 1s ease both;
+}
+
+.icono-recorrido {
+  transition: transform 0.3s ease;
+}
+
+.icono-recorrido:hover {
+  transform: scale(1.1);
+}
+
+@keyframes zoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.btn-entradas {
+  animation: zoomIn 0.8s ease-in-out both;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
